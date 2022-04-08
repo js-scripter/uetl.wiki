@@ -6,4 +6,4 @@ This is a simple utility developed with Node, Express and bunch of good NPM pack
 
 On the client side it uses HTML, Bootstrap CSS, Jquery and Knockout.js to communicate with the Express server asynchronously.
 
-It has sql-scripts folder to create necessary tables in PostgreSQL DB. Please make sure to update .env file to change DB credentials according to your local PGSQL DB Please download PGSQL DB from [here](https://www.postgresqltutorial.com/postgresql-getting-started/install-postgresql/)
+It has sql-scripts folder to create necessary tables in PostgreSQL DB. Please make sure to update .env file to change DB credentials according to your local PGSQL DB Please download PGSQL DB from [here](https://www.postgresqltutorial.com/postgresql-getting-started/install-postgresql/) for Windows OS but there is support for other OS as well.
